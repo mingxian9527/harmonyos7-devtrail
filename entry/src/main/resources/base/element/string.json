@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "DevTrail：HarmonyOS 7 ArkUI 示例",
+      "name": "module_desc"
+    },
+    {
+      "value": "DevTrail 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "DevTrail",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
